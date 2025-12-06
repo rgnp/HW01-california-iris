@@ -1,0 +1,45 @@
+2025-12-06 13:58:40 - INFO - ✅ 日志系统配置完成！开始记录实验...
+2025-12-06 13:58:40 - INFO - Device: cuda
+2025-12-06 13:58:40 - INFO - Hyperparameters: Epochs=50, LR=0.005, WeightDecay=0.001
+2025-12-06 13:58:47 - INFO - Features: 4, Classes: 3
+2025-12-06 13:58:47 - INFO - 
+Model Structure (MLP):
+2025-12-06 13:58:47 - INFO - AdvancedIrisNet(
+  (net): Sequential(
+    (0): Linear(in_features=4, out_features=32, bias=True)
+    (1): ReLU()
+    (2): Dropout(p=0.1, inplace=False)
+    (3): Linear(in_features=32, out_features=16, bias=True)
+    (4): ReLU()
+    (5): Linear(in_features=16, out_features=3, bias=True)
+  )
+)
+2025-12-06 13:58:50 - INFO - 
+Starting Training...
+2025-12-06 13:58:50 - INFO - Epoch 10/50 | Train Acc: 0.975 | Val Acc: 0.900 | Val Loss: 0.1542
+2025-12-06 13:58:51 - INFO - Epoch 20/50 | Train Acc: 0.983 | Val Acc: 0.900 | Val Loss: 0.1207
+2025-12-06 13:58:51 - INFO - Epoch 30/50 | Train Acc: 0.983 | Val Acc: 0.933 | Val Loss: 0.0937
+2025-12-06 13:58:51 - INFO - Epoch 40/50 | Train Acc: 0.975 | Val Acc: 0.933 | Val Loss: 0.1247
+2025-12-06 13:58:51 - INFO - Epoch 50/50 | Train Acc: 0.975 | Val Acc: 0.933 | Val Loss: 0.1021
+2025-12-06 13:58:51 - INFO - 
+Generating Analysis Plots...
+2025-12-06 13:58:53 - INFO - 
+=== Detailed Classification Report ===
+2025-12-06 13:58:53 - INFO -                  precision    recall  f1-score   support
+
+    Iris-setosa       1.00      1.00      1.00        10
+Iris-versicolor       0.89      0.89      0.89         9
+ Iris-virginica       0.91      0.91      0.91        11
+
+       accuracy                           0.93        30
+      macro avg       0.93      0.93      0.93        30
+   weighted avg       0.93      0.93      0.93        30
+
+2025-12-06 13:58:53 - INFO - 
+=== Bad Case Analysis (Misclassified Samples) ===
+2025-12-06 13:58:53 - INFO - Found 2 errors in validation set:
+
+2025-12-06 13:58:53 - INFO - - Sample 0: True='Iris-versicolor' vs Predicted='Iris-virginica'
+2025-12-06 13:58:53 - INFO - - Sample 14: True='Iris-virginica' vs Predicted='Iris-versicolor'
+2025-12-06 13:58:53 - INFO - 
+Analysis: Errors in Iris usually occur between 'Versicolor' and 'Virginica' because their feature distributions overlap significantly.

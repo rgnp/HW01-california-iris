@@ -1,0 +1,16 @@
+# 核心深度学习框架
+torch
+torchvision
+torchaudio
+
+# 数据集加载 (Hugging Face)
+datasets
+
+# 科学计算与数据处理
+numpy
+pandas
+scikit-learn
+
+# 可视化图表 (Matplotlib & Seaborn)
+matplotlib
+seaborn

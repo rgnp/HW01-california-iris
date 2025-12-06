@@ -1,0 +1,10 @@
+# .gitignore
+__pycache__/
+*.py[cod]
+*.csv
+.ipynb_checkpoints/
+.vscode/
+.idea/
+venv/
+training.log
+.venv
